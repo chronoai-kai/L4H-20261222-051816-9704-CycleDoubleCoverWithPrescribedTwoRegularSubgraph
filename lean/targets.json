@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "08f75684f367265ec6bc13d1575b144206cc570fba0835c3939cecf19fbeac86",
-      "source": {
-        "revision": "25acb0b6dfbf0b5d9b44d3d65e1fbd51ae1b22c0",
-        "path": "README.md",
-        "sha256": "8329a19f5dbac8bf72049829f85162b5c4ac53b6daca4fdf7d515d0553d38526",
-        "authors": [
-          "Arthur Hoffmann-Ostenhof"
-        ],
-        "locator": "Cycle Double Covers Containing Predefined 2-Regular Subgraphs, Conjecture paragraph",
-        "prior_credit": "Arthur Hoffmann-Ostenhof posted the conjecture in 2017. Hoffmann-Ostenhof, Cun-Quan Zhang and Zhang Zhang studied non-separating cycles. Xiaoyu Li, Rong-Xia Hao, Rong Luo and Cun-Quan Zhang obtained a sufficient condition involving the cycle rank after deletion and the number of prescribed components."
-      },
       "reading": {
         "en": {
           "statement": "Let $G$ be a 2-connected cubic graph and $S$ a 2-regular subgraph such that $G-E(S)$ is connected. There is a set of cycles of $G$ covering each edge exactly twice and containing every cycle of $S$.",
@@ -35,7 +23,43 @@
           "title": "包含指定二正则子图全部圈的圈双覆盖",
           "value": "当删去指定子图的边后全图仍连通时，能否在同一份圈双覆盖中保留该子图的全部圈？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The empty prescription is permitted. A nonempty prescription can have several components. Two parallel edges may form a cycle. Edge deletion leaves the vertex set unchanged.",
+        "correspondence": {
+          "conclusion": "Every edge belongs to two distinct members of the cover. Each cycle whose edges lie in the prescribed subgraph must be a member.",
+          "correspondence": "A two-regular subgraph has no isolated vertices, so its edge set determines its vertices. Zero degree represents vertices outside it. A finite set of finite edge sets disallows repeated cycles.",
+          "definitions": "Connectivity on a vertex set means every subset that separates no retained edge puts all retained vertices on one side. For a cycle we use only the vertices incident to its edges. The degree predicate counts edge ends.",
+          "hypotheses": "Take a finite loopless graph with at least three vertices. Parallel edges are allowed. The graph is connected and remains connected after any one vertex is deleted. Deleting the edges of $S$ keeps every vertex. A cycle is a connected 2-regular subgraph.",
+          "reviewer": "site-review-cnwuZxcpdzVoXcq_sfmfC1D-Nb-5cIQghuOcaRkcsYY",
+          "scope": "The Garden post uses vertex connectivity of order two and connected cycles. Section 1 of the authors' paper assumes finiteness. Proposition 1.4 constructs a circuit of length two from parallel edges. The paper also discusses a related edge-connectivity formulation using even subgraphs. This inventory follows the Garden definitions. Its question has no upper bound on the cycle rank after deletion or on the number of prescribed components.",
+          "source_statement": "Let $G$ be a 2-connected cubic graph and $S$ a 2-regular subgraph such that $G-E(S)$ is connected. There is a set of cycles of $G$ covering each edge exactly twice and containing every cycle of $S$."
+        },
+        "dependencies": "Finite sets of edges, endpoint counts, vertex subsets, edge deletion and connectivity.",
+        "domains": "Finite loopless cubic graphs with at least three vertices. Edge identifiers distinguish parallel edges.",
+        "evidence": {
+          "audit_sha256": "0131503c35a39b957545fa62c4844ad9aa3e980db4623ea9f852c39e71ddfdd7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9a75e4d8db29d18f16ab33fbec4e473a776975ee1b2a1f3c9c188c8d5b1c45fa"
+        },
+        "nonvacuity": "The complete graph on four vertices and a triangle in it meet the hypotheses. Deleting the triangle edges leaves a spanning star.",
+        "preparer": "site-publication-25acb0b6dfbf0b5d9b44d3d65e1fbd51ae1b22c0",
+        "reviewer": "site-review-cnwuZxcpdzVoXcq_sfmfC1D-Nb-5cIQghuOcaRkcsYY",
+        "source_sha256": "8329a19f5dbac8bf72049829f85162b5c4ac53b6daca4fdf7d515d0553d38526",
+        "target_digest": "08f75684f367265ec6bc13d1575b144206cc570fba0835c3939cecf19fbeac86"
+      },
+      "source": {
+        "authors": [
+          "Arthur Hoffmann-Ostenhof"
+        ],
+        "locator": "Cycle Double Covers Containing Predefined 2-Regular Subgraphs, Conjecture paragraph",
+        "path": "README.md",
+        "prior_credit": "Arthur Hoffmann-Ostenhof posted the conjecture in 2017. Hoffmann-Ostenhof, Cun-Quan Zhang and Zhang Zhang studied non-separating cycles. Xiaoyu Li, Rong-Xia Hao, Rong Luo and Cun-Quan Zhang obtained a sufficient condition involving the cycle rank after deletion and the number of prescribed components.",
+        "revision": "25acb0b6dfbf0b5d9b44d3d65e1fbd51ae1b22c0",
+        "sha256": "8329a19f5dbac8bf72049829f85162b5c4ac53b6daca4fdf7d515d0553d38526"
+      },
+      "state": "ready",
+      "target_digest": "08f75684f367265ec6bc13d1575b144206cc570fba0835c3939cecf19fbeac86"
     }
   }
 }
