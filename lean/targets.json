@@ -9,5 +9,33 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-051816-9704-CycleDoubleCoverWithPrescribedTwoRegularSubgraph",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "08f75684f367265ec6bc13d1575b144206cc570fba0835c3939cecf19fbeac86",
+      "source": {
+        "revision": "25acb0b6dfbf0b5d9b44d3d65e1fbd51ae1b22c0",
+        "path": "README.md",
+        "sha256": "8329a19f5dbac8bf72049829f85162b5c4ac53b6daca4fdf7d515d0553d38526",
+        "authors": [
+          "Arthur Hoffmann-Ostenhof"
+        ],
+        "locator": "Cycle Double Covers Containing Predefined 2-Regular Subgraphs, Conjecture paragraph",
+        "prior_credit": "Arthur Hoffmann-Ostenhof posted the conjecture in 2017. Hoffmann-Ostenhof, Cun-Quan Zhang and Zhang Zhang studied non-separating cycles. Xiaoyu Li, Rong-Xia Hao, Rong Luo and Cun-Quan Zhang obtained a sufficient condition involving the cycle rank after deletion and the number of prescribed components."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a 2-connected cubic graph and $S$ a 2-regular subgraph such that $G-E(S)$ is connected. There is a set of cycles of $G$ covering each edge exactly twice and containing every cycle of $S$.",
+          "title": "Cycle double covers containing all cycles of a prescribed subgraph",
+          "value": "The conjecture asks whether all prescribed disjoint cycles can occur together in an exact double cover when removing their edges preserves connectivity."
+        },
+        "zh": {
+          "statement": "设 $G$ 是二连通三正则图，$S$ 是它的二正则子图，且 $G-E(S)$ 连通。猜想存在由 $G$ 的圈组成的集合，恰好两次覆盖每条边，并包含 $S$ 的每个圈。",
+          "title": "包含指定二正则子图全部圈的圈双覆盖",
+          "value": "当删去指定子图的边后全图仍连通时，能否在同一份圈双覆盖中保留该子图的全部圈？"
+        }
+      }
+    }
+  }
 }
