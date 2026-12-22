@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The prescription may be disconnected or empty. Parallel edges are distinct elements of the edge type and can form a two-edge cycle. The order bound retains standard vertex two-connectivity.",
+      "clause": "vertices",
+      "conclusion": "A finite set of cycles covers each ambient edge exactly twice and includes every cycle contained in the prescribed subgraph.",
+      "definitions": "The edge type allows parallel edges and every edge has two distinct endpoints. The cut predicate is connectivity of the indicated induced vertex set. A cycle is a nonempty connected edge set of degree two at each incident vertex.",
+      "dependencies": "The exact assigned target imports only finite sums and cardinality from Mathlib. The edge incidence and cut connectivity predicates are expressed directly. Lean 4.35.0 compiled under trust zero with warnings treated as errors.",
+      "hypotheses": "The ambient graph is connected and deletion of any vertex leaves it connected. Every vertex has degree three. The prescribed edges have degree zero or two at each vertex, and their deletion preserves connectivity on all vertices.",
+      "nonvacuity": "The complete graph on four vertices with the three edges of one triangle prescribed satisfies all hypotheses. Deleting that triangle leaves a spanning star; the four triangles form the required cover.",
+      "quantifiers": "Every finite loopless graph with at least three vertices and the stated connectivity and cubic degree is considered, for every eligible prescribed subgraph.",
+      "scope_and_credit": "Arthur Hoffmann-Ostenhof posted the conjecture in June 2017. The frozen Garden revision, both linked paper editions and the stated historical attribution agree.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The prescription may be disconnected or empty. Parallel edges are distinct elements of the edge type and can form a two-edge cycle. The order bound retains standard vertex two-connectivity.",
+      "clause": "connected",
+      "conclusion": "A finite set of cycles covers each ambient edge exactly twice and includes every cycle contained in the prescribed subgraph.",
+      "definitions": "The edge type allows parallel edges and every edge has two distinct endpoints. The cut predicate is connectivity of the indicated induced vertex set. A cycle is a nonempty connected edge set of degree two at each incident vertex.",
+      "dependencies": "The exact assigned target imports only finite sums and cardinality from Mathlib. The edge incidence and cut connectivity predicates are expressed directly. Lean 4.35.0 compiled under trust zero with warnings treated as errors.",
+      "hypotheses": "The ambient graph is connected and deletion of any vertex leaves it connected. Every vertex has degree three. The prescribed edges have degree zero or two at each vertex, and their deletion preserves connectivity on all vertices.",
+      "nonvacuity": "The complete graph on four vertices with the three edges of one triangle prescribed satisfies all hypotheses. Deleting that triangle leaves a spanning star; the four triangles form the required cover.",
+      "quantifiers": "Every finite loopless graph with at least three vertices and the stated connectivity and cubic degree is considered, for every eligible prescribed subgraph.",
+      "scope_and_credit": "Arthur Hoffmann-Ostenhof posted the conjecture in June 2017. The frozen Garden revision, both linked paper editions and the stated historical attribution agree.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The prescription may be disconnected or empty. Parallel edges are distinct elements of the edge type and can form a two-edge cycle. The order bound retains standard vertex two-connectivity.",
+      "clause": "deletion",
+      "conclusion": "A finite set of cycles covers each ambient edge exactly twice and includes every cycle contained in the prescribed subgraph.",
+      "definitions": "The edge type allows parallel edges and every edge has two distinct endpoints. The cut predicate is connectivity of the indicated induced vertex set. A cycle is a nonempty connected edge set of degree two at each incident vertex.",
+      "dependencies": "The exact assigned target imports only finite sums and cardinality from Mathlib. The edge incidence and cut connectivity predicates are expressed directly. Lean 4.35.0 compiled under trust zero with warnings treated as errors.",
+      "hypotheses": "The ambient graph is connected and deletion of any vertex leaves it connected. Every vertex has degree three. The prescribed edges have degree zero or two at each vertex, and their deletion preserves connectivity on all vertices.",
+      "nonvacuity": "The complete graph on four vertices with the three edges of one triangle prescribed satisfies all hypotheses. Deleting that triangle leaves a spanning star; the four triangles form the required cover.",
+      "quantifiers": "Every finite loopless graph with at least three vertices and the stated connectivity and cubic degree is considered, for every eligible prescribed subgraph.",
+      "scope_and_credit": "Arthur Hoffmann-Ostenhof posted the conjecture in June 2017. The frozen Garden revision, both linked paper editions and the stated historical attribution agree.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The prescription may be disconnected or empty. Parallel edges are distinct elements of the edge type and can form a two-edge cycle. The order bound retains standard vertex two-connectivity.",
+      "clause": "degree",
+      "conclusion": "A finite set of cycles covers each ambient edge exactly twice and includes every cycle contained in the prescribed subgraph.",
+      "definitions": "The edge type allows parallel edges and every edge has two distinct endpoints. The cut predicate is connectivity of the indicated induced vertex set. A cycle is a nonempty connected edge set of degree two at each incident vertex.",
+      "dependencies": "The exact assigned target imports only finite sums and cardinality from Mathlib. The edge incidence and cut connectivity predicates are expressed directly. Lean 4.35.0 compiled under trust zero with warnings treated as errors.",
+      "hypotheses": "The ambient graph is connected and deletion of any vertex leaves it connected. Every vertex has degree three. The prescribed edges have degree zero or two at each vertex, and their deletion preserves connectivity on all vertices.",
+      "nonvacuity": "The complete graph on four vertices with the three edges of one triangle prescribed satisfies all hypotheses. Deleting that triangle leaves a spanning star; the four triangles form the required cover.",
+      "quantifiers": "Every finite loopless graph with at least three vertices and the stated connectivity and cubic degree is considered, for every eligible prescribed subgraph.",
+      "scope_and_credit": "Arthur Hoffmann-Ostenhof posted the conjecture in June 2017. The frozen Garden revision, both linked paper editions and the stated historical attribution agree.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The prescription may be disconnected or empty. Parallel edges are distinct elements of the edge type and can form a two-edge cycle. The order bound retains standard vertex two-connectivity.",
+      "clause": "regular",
+      "conclusion": "A finite set of cycles covers each ambient edge exactly twice and includes every cycle contained in the prescribed subgraph.",
+      "definitions": "The edge type allows parallel edges and every edge has two distinct endpoints. The cut predicate is connectivity of the indicated induced vertex set. A cycle is a nonempty connected edge set of degree two at each incident vertex.",
+      "dependencies": "The exact assigned target imports only finite sums and cardinality from Mathlib. The edge incidence and cut connectivity predicates are expressed directly. Lean 4.35.0 compiled under trust zero with warnings treated as errors.",
+      "hypotheses": "The ambient graph is connected and deletion of any vertex leaves it connected. Every vertex has degree three. The prescribed edges have degree zero or two at each vertex, and their deletion preserves connectivity on all vertices.",
+      "nonvacuity": "The complete graph on four vertices with the three edges of one triangle prescribed satisfies all hypotheses. Deleting that triangle leaves a spanning star; the four triangles form the required cover.",
+      "quantifiers": "Every finite loopless graph with at least three vertices and the stated connectivity and cubic degree is considered, for every eligible prescribed subgraph.",
+      "scope_and_credit": "Arthur Hoffmann-Ostenhof posted the conjecture in June 2017. The frozen Garden revision, both linked paper editions and the stated historical attribution agree.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The prescription may be disconnected or empty. Parallel edges are distinct elements of the edge type and can form a two-edge cycle. The order bound retains standard vertex two-connectivity.",
+      "clause": "complement",
+      "conclusion": "A finite set of cycles covers each ambient edge exactly twice and includes every cycle contained in the prescribed subgraph.",
+      "definitions": "The edge type allows parallel edges and every edge has two distinct endpoints. The cut predicate is connectivity of the indicated induced vertex set. A cycle is a nonempty connected edge set of degree two at each incident vertex.",
+      "dependencies": "The exact assigned target imports only finite sums and cardinality from Mathlib. The edge incidence and cut connectivity predicates are expressed directly. Lean 4.35.0 compiled under trust zero with warnings treated as errors.",
+      "hypotheses": "The ambient graph is connected and deletion of any vertex leaves it connected. Every vertex has degree three. The prescribed edges have degree zero or two at each vertex, and their deletion preserves connectivity on all vertices.",
+      "nonvacuity": "The complete graph on four vertices with the three edges of one triangle prescribed satisfies all hypotheses. Deleting that triangle leaves a spanning star; the four triangles form the required cover.",
+      "quantifiers": "Every finite loopless graph with at least three vertices and the stated connectivity and cubic degree is considered, for every eligible prescribed subgraph.",
+      "scope_and_credit": "Arthur Hoffmann-Ostenhof posted the conjecture in June 2017. The frozen Garden revision, both linked paper editions and the stated historical attribution agree.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The prescription may be disconnected or empty. Parallel edges are distinct elements of the edge type and can form a two-edge cycle. The order bound retains standard vertex two-connectivity.",
+      "clause": "cover",
+      "conclusion": "A finite set of cycles covers each ambient edge exactly twice and includes every cycle contained in the prescribed subgraph.",
+      "definitions": "The edge type allows parallel edges and every edge has two distinct endpoints. The cut predicate is connectivity of the indicated induced vertex set. A cycle is a nonempty connected edge set of degree two at each incident vertex.",
+      "dependencies": "The exact assigned target imports only finite sums and cardinality from Mathlib. The edge incidence and cut connectivity predicates are expressed directly. Lean 4.35.0 compiled under trust zero with warnings treated as errors.",
+      "hypotheses": "The ambient graph is connected and deletion of any vertex leaves it connected. Every vertex has degree three. The prescribed edges have degree zero or two at each vertex, and their deletion preserves connectivity on all vertices.",
+      "nonvacuity": "The complete graph on four vertices with the three edges of one triangle prescribed satisfies all hypotheses. Deleting that triangle leaves a spanning star; the four triangles form the required cover.",
+      "quantifiers": "Every finite loopless graph with at least three vertices and the stated connectivity and cubic degree is considered, for every eligible prescribed subgraph.",
+      "scope_and_credit": "Arthur Hoffmann-Ostenhof posted the conjecture in June 2017. The frozen Garden revision, both linked paper editions and the stated historical attribution agree.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The prescription may be disconnected or empty. Parallel edges are distinct elements of the edge type and can form a two-edge cycle. The order bound retains standard vertex two-connectivity.",
+      "clause": "twice",
+      "conclusion": "A finite set of cycles covers each ambient edge exactly twice and includes every cycle contained in the prescribed subgraph.",
+      "definitions": "The edge type allows parallel edges and every edge has two distinct endpoints. The cut predicate is connectivity of the indicated induced vertex set. A cycle is a nonempty connected edge set of degree two at each incident vertex.",
+      "dependencies": "The exact assigned target imports only finite sums and cardinality from Mathlib. The edge incidence and cut connectivity predicates are expressed directly. Lean 4.35.0 compiled under trust zero with warnings treated as errors.",
+      "hypotheses": "The ambient graph is connected and deletion of any vertex leaves it connected. Every vertex has degree three. The prescribed edges have degree zero or two at each vertex, and their deletion preserves connectivity on all vertices.",
+      "nonvacuity": "The complete graph on four vertices with the three edges of one triangle prescribed satisfies all hypotheses. Deleting that triangle leaves a spanning star; the four triangles form the required cover.",
+      "quantifiers": "Every finite loopless graph with at least three vertices and the stated connectivity and cubic degree is considered, for every eligible prescribed subgraph.",
+      "scope_and_credit": "Arthur Hoffmann-Ostenhof posted the conjecture in June 2017. The frozen Garden revision, both linked paper editions and the stated historical attribution agree.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The prescription may be disconnected or empty. Parallel edges are distinct elements of the edge type and can form a two-edge cycle. The order bound retains standard vertex two-connectivity.",
+      "clause": "prescribed",
+      "conclusion": "A finite set of cycles covers each ambient edge exactly twice and includes every cycle contained in the prescribed subgraph.",
+      "definitions": "The edge type allows parallel edges and every edge has two distinct endpoints. The cut predicate is connectivity of the indicated induced vertex set. A cycle is a nonempty connected edge set of degree two at each incident vertex.",
+      "dependencies": "The exact assigned target imports only finite sums and cardinality from Mathlib. The edge incidence and cut connectivity predicates are expressed directly. Lean 4.35.0 compiled under trust zero with warnings treated as errors.",
+      "hypotheses": "The ambient graph is connected and deletion of any vertex leaves it connected. Every vertex has degree three. The prescribed edges have degree zero or two at each vertex, and their deletion preserves connectivity on all vertices.",
+      "nonvacuity": "The complete graph on four vertices with the three edges of one triangle prescribed satisfies all hypotheses. Deleting that triangle leaves a spanning star; the four triangles form the required cover.",
+      "quantifiers": "Every finite loopless graph with at least three vertices and the stated connectivity and cubic degree is considered, for every eligible prescribed subgraph.",
+      "scope_and_credit": "Arthur Hoffmann-Ostenhof posted the conjecture in June 2017. The frozen Garden revision, both linked paper editions and the stated historical attribution agree.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9a75e4d8db29d18f16ab33fbec4e473a776975ee1b2a1f3c9c188c8d5b1c45fa",
+  "repository": "lean4human/L4H-20261222-051816-9704-CycleDoubleCoverWithPrescribedTwoRegularSubgraph",
+  "reviewer_operation": "site-review-cnwuZxcpdzVoXcq_sfmfC1D-Nb-5cIQghuOcaRkcsYY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Every finite loopless graph with at least three vertices and the stated connectivity and cubic degree is considered, for every eligible prescribed subgraph. The edge type allows parallel edges and every edge has two distinct endpoints. The cut predicate is connectivity of the indicated induced vertex set. A cycle is a nonempty connected edge set of degree two at each incident vertex. The ambient graph is connected and deletion of any vertex leaves it connected. Every vertex has degree three. The prescribed edges have degree zero or two at each vertex, and their deletion preserves connectivity on all vertices. A finite set of cycles covers each ambient edge exactly twice and includes every cycle contained in the prescribed subgraph. The prescription may be disconnected or empty. Parallel edges are distinct elements of the edge type and can form a two-edge cycle. The order bound retains standard vertex two-connectivity. The complete graph on four vertices with the three edges of one triangle prescribed satisfies all hypotheses. Deleting that triangle leaves a spanning star; the four triangles form the required cover. The exact assigned target imports only finite sums and cardinality from Mathlib. The edge incidence and cut connectivity predicates are expressed directly. Lean 4.35.0 compiled under trust zero with warnings treated as errors. Arthur Hoffmann-Ostenhof posted the conjecture in June 2017. The frozen Garden revision, both linked paper editions and the stated historical attribution agree.",
+  "source_digest": "8329a19f5dbac8bf72049829f85162b5c4ac53b6daca4fdf7d515d0553d38526",
+  "target_id": "proposition"
+}
