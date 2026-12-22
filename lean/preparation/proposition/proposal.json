@@ -1,0 +1,123 @@
+{
+  "clauses": [
+    {
+      "excerpt": "$ 2 $-connected cubic graph",
+      "id": "vertices",
+      "lean_fragment": "2 < Fintype.card V",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ 2 $-connected cubic graph",
+      "id": "connected",
+      "lean_fragment": "connected Set.univ Finset.univ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ 2 $-connected cubic graph",
+      "id": "deletion",
+      "lean_fragment": "∀ x : V, connected {v | v ≠ x} Finset.univ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "cubic graph",
+      "id": "degree",
+      "lean_fragment": "∀ v, degree Finset.univ v = 3",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ 2 $-regular subgraph",
+      "id": "regular",
+      "lean_fragment": "∀ S : Finset E, regular S",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ G-E(S) $ is connected",
+      "id": "complement",
+      "lean_fragment": "connected Set.univ (Finset.univ \\ S)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a cycle double cover",
+      "id": "cover",
+      "lean_fragment": "∃ cover : Finset (Finset E), (∀ C ∈ cover, cycle C)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a cycle double cover",
+      "id": "twice",
+      "lean_fragment": "(∀ e : E, (cover.filter fun C => e ∈ C).card = 2)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "all cycles of $ S $",
+      "id": "prescribed",
+      "lean_fragment": "∀ C : Finset E, C ⊆ S → cycle C → C ∈ cover",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-25acb0b6dfbf0b5d9b44d3d65e1fbd51ae1b22c0",
+  "reading": {
+    "en": {
+      "contribution": "The same cover must realize all the prescribed cycles. It uses each edge twice in distinct cycles.",
+      "credit": "Arthur Hoffmann-Ostenhof posted the conjecture in 2017. Hoffmann-Ostenhof, Cun-Quan Zhang and Zhang Zhang studied non-separating cycles. Xiaoyu Li, Rong-Xia Hao, Rong Luo and Cun-Quan Zhang obtained a sufficient condition involving the cycle rank after deletion and the number of prescribed components.",
+      "motivation": "What happens if several disjoint cycles must occur in a double cover and deleting their edges leaves the graph connected?",
+      "statement": "Let $G$ be a 2-connected cubic graph and $S$ a 2-regular subgraph such that $G-E(S)$ is connected. There is a set of cycles of $G$ covering each edge exactly twice and containing every cycle of $S$.",
+      "title": "Cycle double covers containing all cycles of a prescribed subgraph"
+    },
+    "zh": {
+      "contribution": "所有指定的圈都要保留。每条边恰好出现在两个不同的圈中。",
+      "credit": "Arthur Hoffmann-Ostenhof 于 2017 年发布这个猜想。他与 Cun-Quan Zhang、Zhang Zhang 研究了不分离圈。Xiaoyu Li、Rong-Xia Hao、Rong Luo 和 Cun-Quan Zhang 给出了一个充分条件，涉及删边后的圈空间维数和指定子图的分支数。",
+      "motivation": "若预先选定几个互不相交的圈，删去它们的边后图仍连通，这些圈能同时出现在圈双覆盖中吗？",
+      "statement": "设 $G$ 是二连通三正则图，$S$ 是它的二正则子图，且 $G-E(S)$ 连通。猜想存在由 $G$ 的圈组成的集合，恰好两次覆盖每条边，并包含 $S$ 的每个圈。",
+      "title": "包含指定二正则子图全部圈的圈双覆盖"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-051816-9704-CycleDoubleCoverWithPrescribedTwoRegularSubgraph",
+  "review_scope": {
+    "boundary_cases": "The empty prescription is permitted. A nonempty prescription can have several components. Two parallel edges may form a cycle. Edge deletion leaves the vertex set unchanged.",
+    "correspondence": {
+      "conclusion": "Every edge belongs to two distinct members of the cover. Each cycle whose edges lie in the prescribed subgraph must be a member.",
+      "correspondence": "A two-regular subgraph has no isolated vertices, so its edge set determines its vertices. Zero degree represents vertices outside it. A finite set of finite edge sets disallows repeated cycles.",
+      "definitions": "Connectivity on a vertex set means every subset that separates no retained edge puts all retained vertices on one side. For a cycle we use only the vertices incident to its edges. The degree predicate counts edge ends.",
+      "hypotheses": "Take a finite loopless graph with at least three vertices. Parallel edges are allowed. The graph is connected and remains connected after any one vertex is deleted. Deleting the edges of $S$ keeps every vertex. A cycle is a connected 2-regular subgraph.",
+      "reviewer": "site-review-cnwuZxcpdzVoXcq_sfmfC1D-Nb-5cIQghuOcaRkcsYY",
+      "scope": "The Garden post uses vertex connectivity of order two and connected cycles. Section 1 of the authors' paper assumes finiteness. Proposition 1.4 constructs a circuit of length two from parallel edges. The paper also discusses a related edge-connectivity formulation using even subgraphs. This inventory follows the Garden definitions. Its question has no upper bound on the cycle rank after deletion or on the number of prescribed components.",
+      "source_statement": "Let $G$ be a 2-connected cubic graph and $S$ a 2-regular subgraph such that $G-E(S)$ is connected. There is a set of cycles of $G$ covering each edge exactly twice and containing every cycle of $S$."
+    },
+    "dependencies": "Finite sets of edges, endpoint counts, vertex subsets, edge deletion and connectivity.",
+    "domains": "Finite loopless cubic graphs with at least three vertices. Edge identifiers distinguish parallel edges.",
+    "nonvacuity": "The complete graph on four vertices and a triangle in it meet the hypotheses. Deleting the triangle edges leaves a spanning star.",
+    "preparer": "site-publication-25acb0b6dfbf0b5d9b44d3d65e1fbd51ae1b22c0",
+    "reviewer": "site-review-cnwuZxcpdzVoXcq_sfmfC1D-Nb-5cIQghuOcaRkcsYY",
+    "source_sha256": "8329a19f5dbac8bf72049829f85162b5c4ac53b6daca4fdf7d515d0553d38526",
+    "target_digest": "08f75684f367265ec6bc13d1575b144206cc570fba0835c3939cecf19fbeac86"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Arthur Hoffmann-Ostenhof"
+    ],
+    "locator": "Cycle Double Covers Containing Predefined 2-Regular Subgraphs, Conjecture paragraph",
+    "path": "README.md",
+    "prior_credit": "Arthur Hoffmann-Ostenhof posted the conjecture in 2017. Hoffmann-Ostenhof, Cun-Quan Zhang and Zhang Zhang studied non-separating cycles. Xiaoyu Li, Rong-Xia Hao, Rong Luo and Cun-Quan Zhang obtained a sufficient condition involving the cycle rank after deletion and the number of prescribed components.",
+    "revision": "25acb0b6dfbf0b5d9b44d3d65e1fbd51ae1b22c0",
+    "sha256": "8329a19f5dbac8bf72049829f85162b5c4ac53b6daca4fdf7d515d0553d38526"
+  },
+  "source_digest": "8329a19f5dbac8bf72049829f85162b5c4ac53b6daca4fdf7d515d0553d38526",
+  "sources": {
+    "README.md": {
+      "sha256": "8329a19f5dbac8bf72049829f85162b5c4ac53b6daca4fdf7d515d0553d38526"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Algebra.BigOperators.Group.Finset.Basic\nimport Mathlib.Data.Fintype.Card\n\ndef wishpool_target_prop : Prop :=\n  ∀ (V E : Type) [Fintype V] [Fintype E] [DecidableEq V] [DecidableEq E]\n    (a b : E → V), (∀ e, a e ≠ b e) →\n    let degree := fun (D : Finset E) (v : V) =>\n      ∑ e ∈ D, ((if a e = v then 1 else 0 : ℕ) + (if b e = v then 1 else 0))\n    let connected := fun (A : Set V) (D : Finset E) =>\n      ∀ U : Set V, (∀ e ∈ D, a e ∈ A → b e ∈ A → (a e ∈ U ↔ b e ∈ U)) →\n        ∀ v ∈ A, ∀ w ∈ A, (v ∈ U ↔ w ∈ U)\n    let regular := fun D : Finset E => ∀ v, degree D v = 0 ∨ degree D v = 2\n    let cycle := fun D : Finset E =>\n      D.Nonempty ∧ regular D ∧ connected {v | degree D v ≠ 0} D\n    2 < Fintype.card V → connected Set.univ Finset.univ →\n    (∀ x : V, connected {v | v ≠ x} Finset.univ) →\n    (∀ v, degree Finset.univ v = 3) →\n    ∀ S : Finset E, regular S → connected Set.univ (Finset.univ \\ S) →\n      ∃ cover : Finset (Finset E), (∀ C ∈ cover, cycle C) ∧\n        (∀ e : E, (cover.filter fun C => e ∈ C).card = 2) ∧\n        ∀ C : Finset E, C ⊆ S → cycle C → C ∈ cover\n",
+    "state": "preparing",
+    "target_digest": "08f75684f367265ec6bc13d1575b144206cc570fba0835c3939cecf19fbeac86"
+  },
+  "target_id": "proposition"
+}
